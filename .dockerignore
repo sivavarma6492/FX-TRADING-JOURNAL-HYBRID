@@ -1,0 +1,10 @@
+**/node_modules
+**/__pycache__
+**/.venv
+**/.git
+**/.env
+**/secrets
+stage
+windows/app/dist
+android
+historical-electron-4.0.2

@@ -1,0 +1,25 @@
+{
+  "version": "7.1.11",
+  "changes": {
+    "app/backend/website.py": {
+      "old": "08e575f56bc15091bb38b5242c399dfbc9572dab909725ed606d13826d37cb0f",
+      "new": "25abb49e7b7e96800743f49378aecbe571676434d88e1b5fd418523d3c8b8e4c"
+    },
+    "app/backend/native_shell/JournalHost.cs": {
+      "old": "bf0233bf60e686134d11e9a2a368cccb69d41625a4dca547f52e5f27a25f358d",
+      "new": "eb2909dab7f5b85437903b39db3fa47f729daf086f3144c6cb3174897c090353"
+    },
+    "app/dist/index.html": {
+      "old": "a46e8d9ddb520dfb45370fe856300ff895da4de590547c5f6edf9fa818b401fc",
+      "new": "aa0094e645bba5e44f453d1bc4a691cae5083cbab50116d7091366c5394d5fac"
+    },
+    "app/dist/assets/index-YwY2kzAe.js": {
+      "old": null,
+      "new": "50591c8af01609b3fae9a710a57ca95daf1624a2c717f72f0a4563375a154fb0"
+    },
+    "app/dist/assets/index-C7RLgosQ.css": {
+      "old": null,
+      "new": "2a5628bb9f30531c70c08613b201765606c321afcbb52b349b6d4e0fa6f19617"
+    }
+  }
+}

@@ -1,0 +1,5 @@
+# Hybrid 7.1.7 — Multi-Platform Cloud Integration Edition
+
+Preserves the 7.1.6 application and existing data model. Adds official read-only Match-Trader connection test and account-identity verification, replacement token management, retry/backoff, independent event history, permitted pending orders/symbols and stable-ID provider ledgers, statement-only mapped CSV import fallback, funded tracker link and Match-Trader risk estimates/threshold notifications. Adds Docker Compose/Caddy hosted configuration and an encrypted server token vault. Existing MT5 and manual flows remain unchanged in scope. Hosted website is the common desktop/Android view when deployed; new native cloud/offline merging is not implemented.
+
+USD-only Match-Trader support intentionally retained to avoid mislabeled currency figures in older journal screens. No actual FTM account was connected; API rights must be confirmed separately. No services were purchased. See docs/MATCH-TRADER-7.1.7.md and cloud-deployment/README.md for setup, constraints and sources.

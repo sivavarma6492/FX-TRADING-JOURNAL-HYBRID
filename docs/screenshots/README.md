@@ -1,0 +1,1 @@
+Actual Chromium rendering of the 7.1.4 Appearance Studio in a temporary local browser profile. The screenshots show full-surface glass reflections and the visibly responding preview card, using sample preview content rather than real balances or financial records. The actual movement is interactive; static screenshots show only one animation frame.

@@ -1,0 +1,36 @@
+name: Windows standalone source ZIP
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  windows-source:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Build desktop UI
+        working-directory: desktop/frontend
+        run: |
+          npm ci --ignore-scripts --legacy-peer-deps
+          npm run build
+      - name: Refresh launchable assets
+        run: python tools/prepare_desktop_assets.py
+      - name: Install backend dependencies
+        run: python -m pip install -r windows/requirements-release.txt
+      - name: Test standalone startup
+        run: python tests/test_standalone_source.py
+      - name: Export standalone source ZIP
+        run: |
+          git add -A
+          python tools/export_source_zip.py stage/FX-Journal-Windows-Standalone.zip
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fx-journal-windows-standalone
+          path: stage/FX-Journal-Windows-Standalone.zip
+          if-no-files-found: error

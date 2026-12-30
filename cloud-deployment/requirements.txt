@@ -1,0 +1,10 @@
+alembic==1.20.1
+cryptography==51.0.1
+fastapi==0.168.4
+httpx==0.29.0
+pydantic==2.14.4
+python-multipart==0.0.37
+SQLAlchemy==2.0.59
+uvicorn==0.58.0
+tzdata==2026.6
+keyring==25.7.0

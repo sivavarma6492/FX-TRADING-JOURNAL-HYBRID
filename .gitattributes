@@ -1,0 +1,13 @@
+* text=auto eol=lf
+*.cmd text eol=crlf
+*.bat text eol=crlf
+# Runtime byte hashes and WebView CSP hashes require unchanged file bytes.
+windows/app/dist/** -text
+windows/app/backend/** -text
+android/assets/** -text
+updates/** -text
+*.png binary
+*.webp binary
+*.ico binary
+*.wasm binary
+*.dex binary
